@@ -2,7 +2,7 @@
   "name": "gatspy",
   "package": "gatspy",
   "version": "1.0.0",
-  "title": "مكتبة gatspy — مكتبة gatspy للغة APL للغة APL",
+  "title": "مكتبة gatspy للغة APL",
   "description": "مكتبة gatspy للغة APL. كلمات عربية للغة APL تلف حزمة gatspy.",
   "entry": "gatspy_funcs.py",
   "license": "PSF-2.0",
