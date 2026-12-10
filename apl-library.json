@@ -1,20 +1,20 @@
 {
-  "name": "gatspy",
-  "package": "gatspy",
-  "version": "1.0.0",
-  "title": "مكتبة gatspy للغة APL",
-  "description": "مكتبة gatspy للغة APL. كلمات عربية للغة APL تلف حزمة gatspy.",
-  "entry": "gatspy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "gatspy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "gatspy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-gatspy"
+ "name": "gatspy",
+ "package": "gatspy",
+ "version": "1.0.0",
+ "title": "مكتبة gatspy للغة APL",
+ "description": "تحليل السلاسل الزمنية الفلكية بأسماء عربية: تحليل Lomb-Scargle وقوالب نجوم RR Lyrae.",
+ "entry": "gatspy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "gatspy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "gatspy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-gatspy"
 }
