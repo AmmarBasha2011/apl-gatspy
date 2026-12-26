@@ -3,13 +3,14 @@
   "package": "gatspy",
   "version": "1.0.0",
   "title": "مكتبة gatspy للغة APL",
-  "description": "تحليل السلاسل الزمنية الفلكية بأسماء عربية: تحليل Lomb-Scargle وقوالب نجوم RR Lyrae. Needs numpy (about 20 MB); its own metadata declares nothing.",
+  "description": "تحليل السلاسل الزمنية الفلكية بأسماء عربية: تحليل Lomb-Scargle وقوالب نجوم RR Lyrae. Needs numpy (about 20 MB); its own metadata declares nothing. Needs scipy (about 40 MB) as well as numpy; its own metadata declares nothing.",
   "entry": "gatspy_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
   "requires": [
     "gatspy",
-    "numpy"
+    "numpy",
+    "scipy"
   ],
   "libraries": [],
   "keywords": [
